@@ -5,7 +5,7 @@
 
 - 📫 How to reach me **kevinsanch8854@gmail.com**
 
-- 📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1VqhbSSniLhz-YGeGj5wFysxGrBLbcKQP/view?usp=sharing)
+- 📄 Know about my experiences [My Resume](https://drive.google.com/file/d/1JPRm9Twf3yZOrCQ-Vn-1a7qHcaqKjRNg/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
